@@ -1,0 +1,20 @@
+print("Welcome to the chatbot!")
+print("The chatbot will repeat what you say.")
+user_name = input("What is your name? ")
+print("Nice to meet you, " + user_name + "!")
+
+# prompt the user for input and store it
+stuff_to_echo = input("Enter something for me to repeat: ")
+if stuff_to_echo:
+  print("You said: " + stuff_to_echo)
+else:
+  print("You didn't say anything!")
+def echo_chatbot():
+    print("Welcome to the chatbot!")
+    print("The chatbot will repeat what you say.")
+    while True:
+        stuff_to_echo = input("Enter something for me to repeat (or 'quit' to exit): ")
+        if stuff_to_echo.lower() == 'quit':
+            break
+        print("You said: " + stuff_to_echo)
+echo_chatbot()
